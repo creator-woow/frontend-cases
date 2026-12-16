@@ -3,6 +3,7 @@ import { FC } from 'react';
 import { formatDuration, LOAD_LIMIT, RangeSummary } from 'entities/sensor';
 import { Nullable } from 'shared/types';
 import { clsx, formatDecimal } from 'shared/lib';
+import { Stats } from 'shared/ui';
 
 interface RangeStatsProps {
   summary: RangeSummary;
@@ -34,21 +35,7 @@ export const RangeStats: FC<RangeStatsProps> = ({ summary, visiblePeak }) => {
 
   return (
     <div className='flex flex-col gap-3'>
-      <dl className='grid grid-cols-2 gap-x-6 gap-y-3 md:flex md:gap-x-12'>
-        {stats.map(({ label, value, isAlert }) => (
-          <div key={label}>
-            <dt className='text-sm text-foreground-secondary'>{label}</dt>
-            <dd
-              className={clsx(
-                'text-xl font-bold tabular-nums md:text-2xl',
-                isAlert && 'text-destructive',
-              )}
-            >
-              {value}
-            </dd>
-          </div>
-        ))}
-      </dl>
+      <Stats items={stats} />
       <p
         className={clsx(
           'rounded-md px-4 py-3 text-sm',

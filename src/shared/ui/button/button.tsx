@@ -13,6 +13,7 @@ export interface ButtonProps extends PropsWithChildren, PropsWithClassName {
   color?: ButtonColor;
   size?: ButtonSize;
   title?: string;
+  'aria-label'?: string;
   icon?: ReactNode;
   href?: string;
   loading?: boolean;
@@ -27,6 +28,7 @@ export const Button: FC<ButtonProps> = ({
   color = ButtonColor.Primary,
   size = ButtonSize.Middle,
   title,
+  'aria-label': ariaLabel,
   icon,
   href,
   loading,
@@ -39,7 +41,7 @@ export const Button: FC<ButtonProps> = ({
     color={color}
     size={size}
     title={title}
-    aria-label={title}
+    aria-label={ariaLabel ?? title}
     icon={icon}
     href={href}
     loading={loading}

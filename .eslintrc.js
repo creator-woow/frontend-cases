@@ -22,6 +22,10 @@ module.exports = {
         'react/prop-types': 'off',
         '@typescript-eslint/no-unused-vars': 'error',
         '@typescript-eslint/ban-ts-comment': 'warn',
+        '@typescript-eslint/no-use-before-define': [
+          'error',
+          { variables: false },
+        ],
         '@typescript-eslint/indent': 'off',
         '@typescript-eslint/comma-dangle': 'off',
       },

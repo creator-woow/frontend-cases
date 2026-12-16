@@ -5,6 +5,11 @@ export const enum RoutingPath {
   Planner = '/planner/',
   Sensors = '/sensors/',
   Chat = '/chat-demo/',
+  Board = '/board/',
+  Fleet = '/fleet/',
+  Logs = '/logs/',
+  Sheet = '/sheet/',
+  Tickets = '/tickets/',
 }
 
 export const SITE_URL = 'https://creator-woow.github.io';

@@ -6,3 +6,8 @@ export { formatInteger, formatDecimal, pluralize } from './format';
 export { wait } from './wait';
 export { detectDelimiter, parseCsv, stringifyCsv } from './csv';
 export { createStore } from './create-store';
+export { useAnimationFrame } from './use-animation-frame';
+export { useFrameRate } from './use-frame-rate';
+export { fitCanvas } from './fit-canvas';
+export { toScreen, type Camera, type Point, type Size } from './camera';
+export { useCamera } from './use-camera';

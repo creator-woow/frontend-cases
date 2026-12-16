@@ -7,6 +7,11 @@ export const dynamic = 'force-static';
 const PATHS = [
   RoutingPath.Root,
   RoutingPath.Table,
+  RoutingPath.Tickets,
+  RoutingPath.Fleet,
+  RoutingPath.Board,
+  RoutingPath.Logs,
+  RoutingPath.Sheet,
   RoutingPath.Import,
   RoutingPath.Planner,
   RoutingPath.Sensors,

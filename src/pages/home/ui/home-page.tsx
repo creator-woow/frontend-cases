@@ -4,9 +4,9 @@ import Link from 'next/link';
 import { TableComparison } from 'widgets/table-comparison';
 import { CONTACT_EMAIL, RoutingPath } from 'shared/config';
 
-import { EXPERIENCE, PROJECTS, SERVICES } from '../const';
+import { EXPERIENCE, LOAD_PROJECTS, SERVICES, WORK_PROJECTS } from '../const';
 import { Contact } from './contact';
-import { ProjectCard } from './project-card';
+import { ProjectList } from './project-list';
 import { Section } from './section';
 
 export const HomePage: FC = () => (
@@ -32,12 +32,11 @@ export const HomePage: FC = () => (
           <Link href={RoutingPath.Table}>See what I changed</Link>. The data is
           generated.
         </p>
-        <Section title='More hard cases you can try'>
-          <ul className='grid gap-x-8 gap-y-12 md:grid-cols-2'>
-            {PROJECTS.map((project) => (
-              <ProjectCard key={project.path} project={project} />
-            ))}
-          </ul>
+        <Section title='Interfaces under heavy load'>
+          <ProjectList projects={LOAD_PROJECTS} hasLead />
+        </Section>
+        <Section title='Everyday work that usually goes wrong'>
+          <ProjectList projects={WORK_PROJECTS} />
         </Section>
         <Section title='What you can hire me for'>
           <dl className='grid gap-x-10 gap-y-6 md:grid-cols-3'>

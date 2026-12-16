@@ -1,6 +1,51 @@
 import { RoutingPath } from 'shared/config';
 
-export const PROJECTS = [
+import { Project } from './types';
+
+export const LOAD_PROJECTS: Project[] = [
+  {
+    title: '10,000 seats, 24,000 buyers',
+    description:
+      'A ticket sale that sells out in about a minute. Hundreds of seats change every second, and if someone takes yours first, you get the closest free one.',
+    path: RoutingPath.Tickets,
+    sourcePath: 'widgets/ticket-sale',
+    preview: '/previews/tickets.webp',
+  },
+  {
+    title: '100,000 vans on one map',
+    description:
+      'Every van drives, turns and sometimes breaks down. Zoom in, pick one and follow it, with no clusters and no lag.',
+    path: RoutingPath.Fleet,
+    sourcePath: 'widgets/fleet-map',
+    preview: '/previews/fleet.webp',
+  },
+  {
+    title: 'A million price updates a second',
+    description:
+      '2,000 stocks in a heatmap and a table that sorts itself. You can still scroll, click and pause.',
+    path: RoutingPath.Board,
+    sourcePath: 'widgets/live-board',
+    preview: '/previews/board.webp',
+  },
+  {
+    title: 'Search a million log lines',
+    description:
+      'Results appear as you type, regular expressions included. Find the outage and read what happened around it.',
+    path: RoutingPath.Logs,
+    sourcePath: 'widgets/log-explorer',
+    preview: '/previews/logs.webp',
+  },
+  {
+    title: 'A spreadsheet with 40,000 formulas',
+    description:
+      'Change one price and only the cells that depend on it recalculate, in milliseconds. Paste from Excel, undo, catch formula loops.',
+    path: RoutingPath.Sheet,
+    sourcePath: 'widgets/formula-sheet',
+    preview: '/previews/sheet.webp',
+  },
+];
+
+export const WORK_PROJECTS: Project[] = [
   {
     title: 'Import a messy file',
     description:
