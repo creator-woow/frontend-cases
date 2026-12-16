@@ -1,0 +1,84 @@
+.table-viewport {
+  height: 400px;
+  overflow: auto;
+  contain: strict;
+  container-type: size;
+  font-size: 14px;
+  border-top: 1px solid hsl(var(--border));
+}
+
+.table-viewport:focus-visible {
+  outline-offset: -3px;
+}
+
+.fast-table {
+  width: 100%;
+  border-spacing: 0;
+  border-collapse: separate;
+}
+
+.fast-table :is(th, td) {
+  height: 40px;
+  padding: 0 8px;
+  overflow: hidden;
+  border-bottom: 1px solid hsl(var(--border));
+  white-space: nowrap;
+}
+
+.fast-table th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: hsl(var(--background));
+  color: hsl(var(--foreground-secondary));
+  font-weight: 500;
+}
+
+.fast-table :is(th, td):not(.text-right) {
+  text-align: left;
+}
+
+.fast-table :is(th, td):first-child {
+  padding-left: 16px;
+}
+
+.fast-table :is(th, td).text-right {
+  padding-right: 20px;
+}
+
+.fast-table .table-spacer {
+  padding: 0;
+  border: 0;
+}
+
+.table-narrow-only {
+  display: none;
+}
+
+@container (max-width: 584px) {
+  .table-meter {
+    display: none;
+  }
+}
+
+@container (max-width: 496px) {
+  .table-updated {
+    display: none;
+  }
+}
+
+@container (max-width: 400px) {
+  .table-site {
+    display: none;
+  }
+
+  .table-narrow-only {
+    display: block;
+  }
+}
+
+@media (max-width: 767px) {
+  .table-viewport {
+    height: 280px;
+  }
+}
